@@ -5,7 +5,7 @@
 - Họ và tên: Vũ Tiến Hùng
 - MSSV: 2A202603882
 - Lớp: L3B — Track 2
-- Repo bài nộp: https://github.com/hungvueducation-hash/K5-L3L4-Track2-Day19-Lakehouse-AI-Data
+- Repo bài nộp: https://github.com/hungvueducation-hash/K5-L3L4-Track2-DAY19-VuTienHung-2A202603882-Lakehouse-AI-Data
 - Commit kỹ thuật được kiểm thử: `435d07e6c1f624188e6ce2de45766d3425e2c71b`
 - Môi trường chạy: Windows, Python 3.13.17, pytest 8.4.2, NumPy 2.5.5
 
